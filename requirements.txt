@@ -1,0 +1,11 @@
+gradio
+pandas
+sqlalchemy
+mysql-connector-python
+plotly
+matplotlib
+scikit-learn
+numpy
+streamlit
+python-dotenv
+openpyxl
