@@ -1,6 +1,5 @@
 venv/
-.env
 __pycache__/
+.env
+*.ipynb
 *.pyc
-sql/
-*.sql
